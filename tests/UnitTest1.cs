@@ -29,5 +29,31 @@ namespace myWebApp.Tests
             Assert.Equal(firstMidName, student.FirstMidName);
             Assert.Equal(enrollmentDate, student.EnrollmentDate);
         }
+
+
+        [Fact]
+        public void Student_Constructor_Should_Set_Properties_1()
+        {
+            // Arrange
+            int id = 2;
+            string lastName = "James";
+            string firstMidName = "Moby";
+            DateTime enrollmentDate = new DateTime(2013, 3, 15);
+
+            // Act
+            Student student = new Student
+            {
+                ID = id,
+                LastName = lastName,
+                FirstMidName = firstMidName,
+                EnrollmentDate = enrollmentDate
+            };
+
+            // Assert
+            Assert.Equal(id, student.ID);
+            Assert.Equal(lastName, student.LastName);
+            Assert.Equal(firstMidName, student.FirstMidName);
+            Assert.Equal(enrollmentDate, student.EnrollmentDate);
+        }
     }
 }
